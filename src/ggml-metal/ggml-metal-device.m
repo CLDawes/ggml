@@ -803,6 +803,7 @@ bool ggml_metal_device_supports_op(ggml_metal_device_t dev, const struct ggml_te
         case GGML_OP_OPT_STEP_SGD:
             return has_simdgroup_reduction;
         case GGML_OP_DIAG_MASK_INF:
+        case GGML_OP_IM2COL_3D:
             return true;
         default:
             return false;
