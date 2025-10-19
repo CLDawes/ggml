@@ -698,22 +698,30 @@ typedef struct {
 } ggml_metal_kargs_upscale;
 
 typedef struct {
-    int64_t  ne00;
-    int64_t  ne01;
-    int64_t  ne02;
-    int64_t  ne03;
+    uint64_t ne00;
+    uint64_t ne01;
+    uint64_t ne02;
+    uint64_t ne03;
     uint64_t nb00;
     uint64_t nb01;
     uint64_t nb02;
     uint64_t nb03;
-    int64_t  ne0;
-    int64_t  ne1;
-    int64_t  ne2;
-    int64_t  ne3;
+    uint64_t ne0;
+    uint64_t ne1;
+    uint64_t ne2;
+    uint64_t ne3;
     uint64_t nb0;
     uint64_t nb1;
     uint64_t nb2;
     uint64_t nb3;
+    int32_t lp0;
+    int32_t rp0;
+    int32_t lp1;
+    int32_t rp1;
+    int32_t lp2;
+    int32_t rp2;
+    int32_t lp3;
+    int32_t rp3;
 } ggml_metal_kargs_pad;
 
 typedef struct {
